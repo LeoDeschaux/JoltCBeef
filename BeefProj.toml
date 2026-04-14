@@ -3,6 +3,7 @@ Dependencies = {corlib = "*", raylib-beef = "*"}
 
 [Project]
 Name = "Jolt"
+TargetType = "BeefLib"
 StartupObject = "Jolt.Program"
 
 [Configs.Debug.Win64]
